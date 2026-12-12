@@ -1,0 +1,13 @@
+customer_region,customer_channel,eligible_lines,distinct_orders,active_customers,net_revenue
+East,Partner,142,68,15,19143.66
+East,Web,143,78,14,16146.74
+East,Store,137,71,15,14601.69
+North,Web,162,83,15,20075.99
+North,Store,150,77,15,16834.69
+North,Partner,100,53,15,13516.62
+South,Store,141,64,15,18612.54
+South,Partner,145,71,14,18322.25
+South,Web,126,65,15,15130.25
+West,Store,138,71,14,16904.61
+West,Partner,130,69,15,16819.76
+West,Web,108,55,15,13952.01

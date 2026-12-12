@@ -1,0 +1,7 @@
+product_category,eligible_lines,distinct_orders,total_units,gross_revenue,net_revenue,avg_discount_pct
+Home,305,271,754,57713.46,54249.01,5.97
+Books,262,234,659,42797.41,39939.31,6.89
+Sports,230,210,564,41104.36,38829.72,5.52
+Beauty,274,244,703,26551.97,25168.38,5.78
+Electronics,278,255,664,23173.36,21842.04,5.72
+Office,273,244,694,21187.06,20032.35,5.9
